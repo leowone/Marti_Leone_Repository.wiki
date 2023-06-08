@@ -1,5 +1,9 @@
 This is the wiki for the Environments 3D final project.
 
+Link to the textures zip: https://drive.google.com/file/d/1ZaQQJPWhYo_GsQI_hDuK_tNfoND0rR8Y/view?usp=sharing
+
+The rest (fbx, texture maps...) can be found in the Unity files. If something is missing, please tell me so I can add it.
+
 # Project Previews
 
 ![image](https://github.com/leowone/Marti_Leone_Repository/assets/99959168/3a0c96af-3866-4518-8b86-b84e4d26ac30)
