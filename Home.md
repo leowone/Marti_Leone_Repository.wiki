@@ -10,6 +10,20 @@ This is the wiki for the Environments 3D final project.
 
 ![image](https://github.com/leowone/Marti_Leone_Repository/assets/99959168/bec93699-5654-4bde-a672-d3eda7b94d77)
 
+# Project Process
+
+![image](https://github.com/leowone/Marti_Leone_Repository/assets/99959168/2f6ca536-ada6-40c6-9e51-2109f6de9832) 
+![image](https://github.com/leowone/Marti_Leone_Repository/assets/99959168/6e71ebaa-11d7-403f-b815-81f10eecf31e)
+
+![image](https://github.com/leowone/Marti_Leone_Repository/assets/99959168/10eca120-1f56-4191-886b-a1173c9e9045)
+
+![](https://cdn.discordapp.com/attachments/905916307218784276/1114628586670915654/image.png)
+
+![](https://cdn.discordapp.com/attachments/899069628565848105/1114740414742798387/image.png)
+
+![](https://cdn.discordapp.com/attachments/827120742302351391/1114765911946174578/image.png)
+
+![](https://cdn.discordapp.com/attachments/905916307218784276/1115785107073155196/image.png)
 
 # Assets used
 
