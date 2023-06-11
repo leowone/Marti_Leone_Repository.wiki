@@ -4,7 +4,7 @@ Link to the textures zip: https://drive.google.com/file/d/1ZaQQJPWhYo_GsQI_hDuK_
 
 The rest (fbx, texture maps...) can be found in the Unity files. If something is missing, please tell me so I can add it.
 
-IMPORTANT! To correctly measure the scale of the building I used the fbx model on Atenea. I just noticed while making the Practice 01 reevaluation it's different from the one used for correcting the exercise. Please, use the model on Atenea if the scale of the building doesn't look correct. Thank you.
+IMPORTANT! To correctly measure the scale of the building I used the fbx model on Atenea. I just noticed while making the Practice 01 reevaluation that it's different from the one used for correcting the exercise. Please, use the model on Atenea if the scale of the building doesn't look correct. Thank you.
 
 # Project Previews
 
