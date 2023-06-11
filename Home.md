@@ -1,6 +1,6 @@
 This is the wiki for the Environments 3D final project.
 
-Link to the textures zip: https://drive.google.com/file/d/1ZaQQJPWhYo_GsQI_hDuK_tNfoND0rR8Y/view?usp=sharing
+Link to the textures zip (the file is about 1GB so it was too big for Atenea and I didn't want to split it into too many folders): https://drive.google.com/file/d/1ZaQQJPWhYo_GsQI_hDuK_tNfoND0rR8Y/view?usp=sharing
 
 The rest (fbx, texture maps...) can be found in the Unity files. If something is missing, please tell me so I can add it.
 
